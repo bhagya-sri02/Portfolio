@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Bhagya Sri Bandla - BTech Information Technology student at VVIT. Aspiring Software Engineer with expertise in Java, Spring Boot, DSA, and UI/UX design.">
+    <meta name="keywords" content="Bhagya Sri Bandla, Software Engineer, Portfolio, Java Developer, Spring Boot, Web Developer, VVIT, Information Technology">
+    <meta name="author" content="Bhagya Sri Bandla">
+    <title>Bhagya Sri Bandla | Software Engineer & Backend Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor Glow Background -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="myHeader">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="logoLink">
+                Bhagya <span class="logo-accent">Sri</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" id="navHome">Home</a>
+                <a href="#about" class="nav-link" id="navAbout">About & Education</a>
+                <a href="#skills" class="nav-link" id="navSkills">Skills</a>
+                <a href="#experience" class="nav-link" id="navExperience">Experience</a>
+                <a href="#projects" class="nav-link" id="navProjects">Projects</a>
+                <a href="#coding-profiles" class="nav-link" id="navCertifications">Coding Profiles</a>
+                <a href="#contact" class="nav-link" id="navContact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle visual theme">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="mobileToggle" aria-label="Toggle mobile menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge"><i class="fa-solid fa-graduation-cap"></i> VVIT'27 IT Student</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <br><span class="gradient-text">Bhagya Sri Bandla</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Aspiring Software Engineer & <span class="typed-text">Backend Developer</span>
+                    </h2>
+                    <p class="hero-description">
+                        Motivated IT student with strong foundations in Java, OOP, DSA, and Spring Boot. I specialize in building scalable backend applications, REST APIs, and designing interactive, responsive user interfaces.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="heroBtnProjects">
+                            <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="heroBtnContact">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    <div class="social-links-container">
+                        <span class="social-label">Connect with me:</span>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/bhagya02" target="_blank" rel="noopener" class="social-icon-btn" id="socialLinkedin" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/bhagya-sri02" target="_blank" rel="noopener" class="social-icon-btn" id="socialGithub" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://leetcode.com/u/bhagya_sri02/" target="_blank" rel="noopener" class="social-icon-btn" id="socialLeetcode" aria-label="LeetCode Profile">
+                                <i class="fa-solid fa-code"></i>
+                            </a>
+                            <a href="https://www.hackerrank.com/bhagyasri1207" target="_blank" rel="noopener" class="social-icon-btn" id="socialHackerrank" aria-label="HackerRank Profile">
+                                <i class="fa-brands fa-hackerrank"></i>
+                            </a>
+                            <a href="https://codechef.com/users/VVIT23BQ1A1207" target="_blank" rel="noopener" class="social-icon-btn" id="socialCodechef" aria-label="CodeChef Profile">
+                                <i class="fa-solid fa-terminal"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-wrapper animate-float">
+                        <img src="assets/avatar.jpg" alt="Bhagya Sri Bandla Vector Illustration" class="hero-avatar" id="heroAvatarImg">
+                        <div class="glow-bg"></div>
+                        <div class="floating-badge badge-1">
+                            <i class="fa-brands fa-java text-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fa-solid fa-leaf text-spring"></i>
+                            <span>Spring Boot</span>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <i class="fa-solid fa-database text-sql"></i>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator-container">
+                <a href="#about" class="scroll-indicator" id="scrollDown" aria-label="Scroll down to About section">
+                    <span class="mouse-wheel"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">My educational background and academic journey</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info-card card-glow">
+                        <h3>My Journey</h3>
+                        <p>I am a passionate Information Technology undergraduate student at Vasireddy Venkatadri International Technological University (VVIT), set to graduate in 2027. My technical interest lies heavily in backend systems, object-oriented software engineering, and cloud infrastructures.</p>
+                        <p>With an academic foundation combining core software principles and practical hands-on experience, I enjoy solving algorithmic problems and structuring clean RESTful architectures. Having worked in UI/UX designer and web implementation contexts, I bring a holistic understanding of how sleek frontend components interact with robust backend services.</p>
+                        <div class="quick-facts">
+                            <div class="fact-item">
+                                <span class="fact-number">8.47</span>
+                                <span class="fact-label">B.Tech CGPA</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-number">97%</span>
+                                <span class="fact-label">Intermediate Score</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-number">10+</span>
+                                <span class="fact-label">Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="education-timeline-container">
+                        <h3>Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item card-glow" id="eduBtech">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2023 - 2027</div>
+                                <h4 class="timeline-title">Bachelor of Technology</h4>
+                                <h5 class="timeline-subtitle">Vasireddy Venkatadri International Technological University</h5>
+                                <p class="timeline-text">Specialization in Information Technology. Core subjects include OOP, DSA, Database Systems, Computer Networks, and Cloud Computing.</p>
+                                <span class="grade-badge">CGPA: 8.47</span>
+                            </div>
+                            
+                            <div class="timeline-item card-glow" id="eduInter">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2021 - 2023</div>
+                                <h4 class="timeline-title">Intermediate Education</h4>
+                                <h5 class="timeline-subtitle">JRR Navodaya Junior College</h5>
+                                <p class="timeline-text">MPC (Mathematics, Physics, Chemistry) Stream. Focused on analytical and problem-solving skills.</p>
+                                <span class="grade-badge">Score: 97%</span>
+                            </div>
+                            
+                            <div class="timeline-item card-glow" id="eduSsc">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2021</div>
+                                <h4 class="timeline-title">SSC (Secondary School Certificate)</h4>
+                                <h5 class="timeline-subtitle">AP Model School and Junior College</h5>
+                                <p class="timeline-text">Completed secondary schooling with academic excellence and active sports involvement.</p>
+                                <span class="grade-badge">Score: 77%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section alternate-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">The technological toolbox I bring to my engineering work</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category-card card-glow" id="skillsLang">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-code-branch category-icon"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><i class="fa-brands fa-java text-java"></i> Java <span class="level">Advanced</span></div>
+                            <div class="skill-badge"><i class="fa-brands fa-python text-python"></i> Python</div>
+                            <div class="skill-badge"><span class="c-symbol">C</span> C Programming</div>
+                            <div class="skill-badge"><i class="fa-solid fa-gears"></i> Data Structures (DSA)</div>
+                            <div class="skill-badge"><i class="fa-solid fa-cubes"></i> OOP Principles</div>
+                        </div>
+                    </div>
+
+                    <!-- Web Technologies -->
+                    <div class="skill-category-card card-glow" id="skillsWeb">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-globe category-icon"></i>
+                            <h3>Web & Frontend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><i class="fa-brands fa-html5 text-html"></i> HTML5</div>
+                            <div class="skill-badge"><i class="fa-brands fa-css3-alt text-css"></i> CSS3</div>
+                            <div class="skill-badge"><i class="fa-brands fa-js text-js"></i> JavaScript (ES6+)</div>
+                            <div class="skill-badge"><i class="fa-brands fa-react text-react"></i> React (Basic)</div>
+                            <div class="skill-badge"><i class="fa-solid fa-pen-nib"></i> UI/UX Design</div>
+                            <div class="skill-badge"><i class="fa-solid fa-mobile-screen-button"></i> Responsive Web Design</div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks & Core Concepts -->
+                    <div class="skill-category-card card-glow" id="skillsFrameworks">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-layer-group category-icon"></i>
+                            <h3>Frameworks & APIs</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><i class="fa-solid fa-leaf text-spring"></i> Spring Boot</div>
+                            <div class="skill-badge"><i class="fa-solid fa-leaf text-spring-mvc"></i> Spring MVC</div>
+                            <div class="skill-badge"><i class="fa-solid fa-network-wired"></i> REST APIs</div>
+                            <div class="skill-badge"><i class="fa-solid fa-server"></i> Microservices Architecture</div>
+                            <div class="skill-badge"><i class="fa-solid fa-shield-halved"></i> JWT Authentication</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools, Databases & Others -->
+                    <div class="skill-category-card card-glow" id="skillsTools">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
+                            <h3>Tools & Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><i class="fa-solid fa-database text-sql"></i> SQL / Relational Databases</div>
+                            <div class="skill-badge"><i class="fa-brands fa-git-alt text-git"></i> Git</div>
+                            <div class="skill-badge"><i class="fa-brands fa-github text-github"></i> GitHub</div>
+                            <div class="skill-badge"><span class="eclipse-symbol">E</span> Eclipse IDE</div>
+                            <div class="skill-badge"><i class="fa-solid fa-code text-vs"></i> VS Code</div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">Professional experience in tech and interface development</p>
+                </div>
+
+                <div class="experience-card card-glow" id="expCard1">
+                    <div class="experience-header">
+                        <div class="company-logo-area">
+                            <i class="fa-solid fa-laptop-code exp-placeholder-logo"></i>
+                        </div>
+                        <div class="company-details">
+                            <h3 class="role-title">UI/UX Designer Intern</h3>
+                            <h4 class="company-name">Welcome WebWorks <span class="badge-remote">Remote</span></h4>
+                        </div>
+                        <div class="duration-badge">
+                            <i class="fa-regular fa-calendar-days"></i> July 2025 - Oct 2025
+                        </div>
+                    </div>
+                    <div class="experience-body">
+                        <p class="experience-intro">
+                            Collaborated in a fast-paced, agile team environment focused on designing, building, and deploying highly responsive, user-centered web applications.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>
+                                <i class="fa-solid fa-circle-check bullet-icon"></i>
+                                <span>Collaborated in an agile team environment to design and build responsive web interfaces matching modern design standards.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check bullet-icon"></i>
+                                <span>Practiced strict Git-based version control workflows and participated in cooperative peer code reviews to ensure code quality.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check bullet-icon"></i>
+                                <span>Documented engineering and project design requirements clearly, translating user-centered layout specifications into functional interactive prototypes using <strong>HTML, CSS, and JavaScript</strong>.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section alternate-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Featured Project</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">Application of backend architectures and client interface practices</p>
+                </div>
+
+                <div class="project-showcase card-glow" id="projShowcase">
+                    <div class="project-details">
+                        <span class="project-type-badge">Microservices Fullstack Project</span>
+                        <h3 class="project-title">Parent–Teacher Communication System</h3>
+                        <p class="project-summary">
+                            A secure, enterprise-ready platform designed to facilitate seamless school communication, academic tracking, and administrative workflows. 
+                        </p>
+                        
+                        <div class="project-key-points">
+                            <div class="point-item">
+                                <i class="fa-solid fa-shield-halved text-cyan"></i>
+                                <div>
+                                    <strong>Role-based Authorization:</strong> Implemented secure authentication and authorization flows utilizing Spring Security and JWT.
+                                </div>
+                            </div>
+                            <div class="point-item">
+                                <i class="fa-solid fa-comments text-violet"></i>
+                                <div>
+                                    <strong>Real-time Communication:</strong> Designed and deployed real-time communication protocols supporting instant query exchanges.
+                                </div>
+                            </div>
+                            <div class="point-item">
+                                <i class="fa-solid fa-gauge-high text-cyan"></i>
+                                <div>
+                                    <strong>SQL Query Optimization:</strong> Improved system response time and ensured database consistency through relational schema design and SQL optimization.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">Microservices</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/bhagya-sri02" target="_blank" rel="noopener" class="btn btn-primary btn-sm" id="projectRepoLink">
+                                <i class="fa-brands fa-github"></i> Repository Link
+                            </a>
+                            <span class="project-status"><i class="fa-solid fa-circle-check text-green animate-pulse"></i> Fully Functional Backend</span>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Coding Profiles Section -->
+        <section id="coding-profiles" class="section coding-profiles-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Coding Platforms & Problem Solving</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">Active presence and technical ratings across major competitive programming and software engineering portals</p>
+                </div>
+
+                <div class="coding-profiles-grid">
+                    <!-- LeetCode Card -->
+                    <div class="profile-card card-glow" id="cardLeetcodeProfile">
+                        <div class="profile-icon-wrapper bg-leetcode">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>LeetCode</h3>
+                        <p class="profile-username">@bhagya_sri02</p>
+                        <p class="profile-desc">Focuses on building core competencies in algorithmic design and efficient data structures. Regularly solves problems on dynamic programming, trees, and system design logic.</p>
+                        <div class="profile-badges">
+                            <span class="p-badge">Data Structures</span>
+                            <span class="p-badge">Algorithms</span>
+                            <span class="p-badge">SQL Queries</span>
+                        </div>
+                        <a href="https://leetcode.com/u/bhagya_sri02/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm profile-btn">
+                            View Profile <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- GitHub Card -->
+                    <div class="profile-card card-glow" id="cardGithubProfile">
+                        <div class="profile-icon-wrapper bg-github">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p class="profile-username">@bhagya-sri02</p>
+                        <p class="profile-desc">Hosts microservice backends, UI/UX designs, and Java code. Demonstrates active version control habits, clean commit histories, and documentation standards.</p>
+                        <div class="profile-badges">
+                            <span class="p-badge">Spring Boot Backend</span>
+                            <span class="p-badge">Git Workflows</span>
+                            <span class="p-badge">Responsive UI</span>
+                        </div>
+                        <a href="https://github.com/bhagya-sri02" target="_blank" rel="noopener" class="btn btn-secondary btn-sm profile-btn">
+                            View Repositories <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- HackerRank Card -->
+                    <div class="profile-card card-glow" id="cardHackerrankProfile">
+                        <div class="profile-icon-wrapper bg-hackerrank">
+                            <i class="fa-brands fa-hackerrank"></i>
+                        </div>
+                        <h3>HackerRank</h3>
+                        <p class="profile-username">@bhagyasri1207</p>
+                        <p class="profile-desc">Utilized for foundational SQL databases and algorithmic screening prep. Completed certifications validating data query structures and database designs.</p>
+                        <div class="profile-badges">
+                            <span class="p-badge">SQL Basic Gold</span>
+                            <span class="p-badge">Java Standard</span>
+                            <span class="p-badge">Problem Solving</span>
+                        </div>
+                        <a href="https://www.hackerrank.com/bhagyasri1207" target="_blank" rel="noopener" class="btn btn-secondary btn-sm profile-btn">
+                            View Verification <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- CodeChef Card -->
+                    <div class="profile-card card-glow" id="cardCodechefProfile">
+                        <div class="profile-icon-wrapper bg-codechef">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <h3>CodeChef</h3>
+                        <p class="profile-username">@VVIT23BQ1A1207</p>
+                        <p class="profile-desc">Participates in competitive programming rounds to improve speed, runtime optimization, and logic building under tight complexity constraints.</p>
+                        <div class="profile-badges">
+                            <span class="p-badge">Competitive Contests</span>
+                            <span class="p-badge">Complexity Analysis</span>
+                            <span class="p-badge">Speed Coding</span>
+                        </div>
+                        <a href="https://codechef.com/users/VVIT23BQ1A1207" target="_blank" rel="noopener" class="btn btn-secondary btn-sm profile-btn">
+                            View Rating <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section alternate-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">Let's connect, share ideas, or discuss internship opportunities</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-details-list">
+                            <!-- Email -->
+                            <div class="contact-detail-item card-glow" id="contactEmailCard">
+                                <div class="contact-icon bg-violet">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email Address</h4>
+                                    <a href="mailto:bhagyachowdary2@gmail.com" class="contact-link">bhagyachowdary2@gmail.com</a>
+                                    <button class="btn-copy" id="btnCopyEmail" title="Copy email address" aria-label="Copy email address">
+                                        <i class="fa-regular fa-copy" id="copyEmailIcon"></i> Copy
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="contact-detail-item card-glow" id="contactPhoneCard">
+                                <div class="contact-icon bg-cyan">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone Number</h4>
+                                    <a href="tel:+917842274273" class="contact-link">+91 7842274273</a>
+                                </div>
+                            </div>
+
+                            <!-- Location -->
+                            <div class="contact-detail-item card-glow" id="contactLocationCard">
+                                <div class="contact-icon bg-violet">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p class="contact-link">Guntur, Andhra Pradesh, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <h4>Professional Portals</h4>
+                            <div class="social-grid">
+                                <a href="https://linkedin.com/in/bhagya02" target="_blank" rel="noopener" class="social-card-link card-glow" id="contactLinkedin">
+                                    <i class="fa-brands fa-linkedin-in text-linkedin"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://github.com/bhagya-sri02" target="_blank" rel="noopener" class="social-card-link card-glow" id="contactGithub">
+                                    <i class="fa-brands fa-github text-white"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://leetcode.com/u/bhagya_sri02/" target="_blank" rel="noopener" class="social-card-link card-glow" id="contactLeetcode">
+                                    <i class="fa-solid fa-code text-leetcode"></i>
+                                    <span>LeetCode</span>
+                                </a>
+                                <a href="https://www.hackerrank.com/bhagyasri1207" target="_blank" rel="noopener" class="social-card-link card-glow" id="contactHackerrank">
+                                    <i class="fa-brands fa-hackerrank text-hackerrank"></i>
+                                    <span>HackerRank</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container card-glow">
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="formName">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user input-icon"></i>
+                                    <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="formEmail">Your Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon"></i>
+                                    <input type="email" id="formEmail" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="formSubject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-bookmark input-icon"></i>
+                                    <input type="text" id="formSubject" name="subject" placeholder="Internship Opportunity" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="formMessage">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-comment input-icon message-icon"></i>
+                                    <textarea id="formMessage" name="message" rows="5" placeholder="Hi Bhagya Sri, I loved your portfolio..." required></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="btnSubmitForm">
+                                <span>Send Message</span> <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
